@@ -1,0 +1,50 @@
+export const products = [
+  {
+    id: 1,
+    name: "Kanjeevaram Pure Silk Saree",
+    category: "Pure Silk",
+    price: 15499,
+    image: "https://images.unsplash.com/photo-1583391733958-d6e6ab67ade4?q=80&w=1915&auto=format&fit=crop",
+    description: "A gorgeous cream and gold Kanjeevaram silk saree with intricate maroon zari borders. Perfect for weddings and grand occasions.",
+  },
+  {
+    id: 2,
+    name: "Banarasi Handloom Saree",
+    category: "Handloom",
+    price: 8999,
+    image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1974&auto=format&fit=crop",
+    description: "Traditional maroon Banarasi handloom saree featuring golden motifs throughout. A timeless classic.",
+  },
+  {
+    id: 3,
+    name: "Tussar Silk Handpainted Saree",
+    category: "Handmade",
+    price: 12500,
+    image: "https://images.unsplash.com/photo-1634710173672-8d77a83d7fb8?q=80&w=1974&auto=format&fit=crop",
+    description: "Elegant pure Tussar silk saree with stunning handmade Madhubani motifs in maroon and gold tones.",
+  },
+  {
+    id: 4,
+    name: "Chanderi Silk Heritage Saree",
+    category: "Pure Silk",
+    price: 11200,
+    image: "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?q=80&w=1974&auto=format&fit=crop",
+    description: "Lightweight cream Chanderi silk with delicate gold buttis. A classic choice for an understated premium look.",
+  },
+  {
+    id: 5,
+    name: "Mangalagiri Cotton Silk",
+    category: "Handloom",
+    price: 6500,
+    image: "https://images.unsplash.com/photo-1589465885857-44edb59bbff2?q=80&w=1974&auto=format&fit=crop",
+    description: "Simple yet elegant Handloom Mangalagiri in deep maroon with a contrast golden zari border.",
+  },
+  {
+    id: 6,
+    name: "Kalamkari Handmade Art Saree",
+    category: "Handmade",
+    price: 9800,
+    image: "https://images.unsplash.com/photo-1596455607563-ad6193f76b11?q=80&w=1974&auto=format&fit=crop",
+    description: "Intricate handmade Kalamkari designs on soft cotton silk, featuring maroon and beige traditional art.",
+  }
+];
